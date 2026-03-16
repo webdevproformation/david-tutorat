@@ -34,3 +34,5 @@ pour chaque commit
     - qui 
     - quand 
     - id fizheizzhiz
+    - les fichiers 
+    - avec les modifications 
